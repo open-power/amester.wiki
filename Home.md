@@ -1,4 +1,4 @@
-Automated Measurement of Systems for Energy and Temperature Reporting (AMESTER)
+# Automated Measurement of Systems for Energy and Temperature Reporting (AMESTER)
 
 AMESTER is a software tool to remotely collect power, temperature, fan speed, and performance data from IBM servers and control power management policies in those servers. 
 
