@@ -14,3 +14,7 @@ AMESTER provides functions to 1) download and graph sensors,
                               5) control remote jobs to be run on servers. 
 
 The user can control AMESTER by writing scripts in the popular TCL language to automate the operation modes of the server and collection of data. AMESTER can attach to multiple servers simultaneously to enable cluster-level power management studies.
+
+
+## Future Work
+1) Get working on PPC64 like Ubuntu.
