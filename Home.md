@@ -18,3 +18,4 @@ The user can control AMESTER by writing scripts in the popular TCL language to a
 
 ## Future Work
 1) Get working on PPC64 like Ubuntu.
+2) Get working on OpenBMC.
